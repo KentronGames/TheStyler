@@ -8,7 +8,6 @@
 	"CreatedBy": "Kentron Cowboys",
 	"CanContainContent": false,
 	"Installed": false,
-	"EngineVersion": "5.8.0",
 	"Modules": [
 		{
 			"Name": "TheStyler",
